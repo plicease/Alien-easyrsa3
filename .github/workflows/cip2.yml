@@ -12,7 +12,7 @@ permissions:
 
 jobs:
   cip2:
-    uses: uperl/rust-upt-cip2/.github/workflows/distribution.yml@main
+    uses: uperl/rust-upt-cip2/.github/workflows/distribution.yml@v0
     with:
       # Installing EasyRSA uses GitHub's API, which allows few requests without it.
       github-token: true
