@@ -5,7 +5,7 @@ use warnings;
 use 5.008001;
 use Path::Tiny ();
 use base qw( Alien::Base );
-use Archive::Tar;
+use Archive::Tar 1.40;
 use Carp ();
 use File::chdir;
 
@@ -71,7 +71,7 @@ sub extract
   
   local $CWD = "$path";
   my $archive = Archive::Tar->new;
-  my @files = Archive::Tar->read($class->tarball);
+  my @files = Archive::Tar->read($class->tarball->stringify);
   Carp::croak "Error reading tarball" unless @files > 0;
 
   foreach my $file (@files)
