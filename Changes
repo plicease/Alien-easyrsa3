@@ -1,6 +1,8 @@
 Revision history for {{$dist->name}}
 
 {{$NEXT}}
+  - Fix extract method with the Archive::Tar that comes with Perl 5.10 and 5.12
+  - Require Archive::Tar 1.40
 
 0.02      2022-10-20 04:00:24 -0600
   - Update for new GitHub interface.
