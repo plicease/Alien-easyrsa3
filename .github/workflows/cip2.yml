@@ -1,0 +1,16 @@
+name: CIP2
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  cip2:
+    uses: uperl/rust-upt-cip2/.github/workflows/distribution.yml@main
+    with:
+      # Installing EasyRSA uses GitHub's API, which allows few requests without it.
+      github-token: true
